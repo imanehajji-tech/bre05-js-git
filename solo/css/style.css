@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* --- VERSION MOBILE (< 768px) --- */
+header {
+    height: 5vh;
+    background-color: #3d348b;
+}
+
+main {
+    height: 85vh;
+    background-color: #ffffff; 
+}
+
+footer {
+    height: 10vh;
+    background-color: #3d348b;
+}
+
+/* --- VERSION ORDINATEUR (>= 768px) --- */
+@media (min-width: 768px) {
+    header {
+        height: 10vh;
+        background-color: #a31621;
+    }
+
+    main {
+        height: 70vh;
+       
+    }
+
+    footer {
+        height: 20vh;
+        background-color: #a31621;
+    }
+}
